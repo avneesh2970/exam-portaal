@@ -32,4 +32,8 @@ app.use("/api",viewResult)
 // admin permission
 import adminPermission from './routes/admin.permission.routes.js'
 app.use("/api",adminPermission)
+
+app.get("/",(req,res)=>{
+    res.send("Running mode")
+})
 export default app;
